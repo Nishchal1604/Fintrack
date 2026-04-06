@@ -2,6 +2,11 @@
 
 FastAPI backend for a finance-style dashboard: **users and roles**, **financial records** (with **soft delete**), **aggregated dashboard** data, **JWT auth**, and **PostgreSQL** via SQLAlchemy 2 (async).
 
+## API documentation
+
+- **Markdown reference:** [docs/API.md](docs/API.md) — endpoints, roles, bodies, query params, errors, and examples.
+- **Interactive (when the server is running):** [Swagger UI](http://127.0.0.1:8000/docs) · [ReDoc](http://127.0.0.1:8000/redoc) · OpenAPI JSON at `/openapi.json`.
+
 ## Assumptions
 
 - **Currency**: single currency **INR** (rupee), stored per row as `currency_code` default `INR` and `Numeric(14,2)` amounts.
